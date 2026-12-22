@@ -4,7 +4,7 @@ An **Enterprise-Grade AI-Powered Proposal & Cover Letter Generation Platform** w
 
 ---
 
-## Table of Contents
+## Table of Content
 
 - [Project Overview](#project-overview)
 - [Features](#features)
